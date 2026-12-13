@@ -120,14 +120,14 @@ const ELF_META: Record<
     bubblePosClass: 'left-4 sm:left-6',
     tailPosClass: 'left-12 sm:left-16',
   },
-  pip: {
+pip: {
     badgeStyle: 'bg-rose-400/25 text-rose-100 border-rose-300/60',
     glowBorder: 'rgba(251, 113, 133, 0.78)',
     emoji: '🧣',
     roleEn: 'Sentimental Elf',
     roleHe: 'השדון הסנטימנטלי',
     bubblePosClass: 'left-1/2 -translate-x-1/2',
-    tailPosClass: 'left-[34%] sm:left-[38%] -translate-x-1/2',
+    tailPosClass: 'left-[22%] sm:left-[24%] -translate-x-1/2',
   },
   ziggy: {
     badgeStyle: 'bg-amber-300/25 text-amber-100 border-amber-300/70',
