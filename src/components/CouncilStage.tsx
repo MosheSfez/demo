@@ -127,7 +127,7 @@ const ELF_META: Record<
     roleEn: 'Sentimental Elf',
     roleHe: 'השדון הסנטימנטלי',
     bubblePosClass: 'left-1/2 -translate-x-1/2',
-    tailPosClass: 'left-1/2 -translate-x-1/2',
+    tailPosClass: 'left-[34%] sm:left-[38%] -translate-x-1/2',
   },
   ziggy: {
     badgeStyle: 'bg-amber-300/25 text-amber-100 border-amber-300/70',
