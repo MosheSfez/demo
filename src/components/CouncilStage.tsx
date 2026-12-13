@@ -126,8 +126,8 @@ pip: {
     emoji: '🧣',
     roleEn: 'Sentimental Elf',
     roleHe: 'השדון הסנטימנטלי',
-    bubblePosClass: 'left-1/2 -translate-x-1/2',
-    tailPosClass: 'left-[22%] sm:left-[24%] -translate-x-1/2',
+    bubblePosClass: 'left-[46%] sm:left-[47%] -translate-x-1/2',
+    tailPosClass: 'left-[10%] sm:left-[12%] -translate-x-1/2',
   },
   ziggy: {
     badgeStyle: 'bg-amber-300/25 text-amber-100 border-amber-300/70',
