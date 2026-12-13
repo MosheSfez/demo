@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes confettiFall {
+  0% {
+    transform: translateY(-10%) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(700px) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+@keyframes stageSnow {
+  0% {
+    transform: translateY(-15px) translateX(0px);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(330px) translateX(18px);
+    opacity: 0.85;
+  }
+  90% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(690px) translateX(-14px);
+    opacity: 0;
+  }
+}
+
+@keyframes stagePulseLeft {
+  0%, 100% {
+    transform: scale(1.035) translate3d(1.4%, -0.4%, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(2.0%, -0.9%, 0);
+  }
+}
+
+@keyframes stagePulseCenter {
+  0%, 100% {
+    transform: scale(1.035) translate3d(0%, -0.4%, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(0%, -0.9%, 0);
+  }
+}
+
+@keyframes stagePulseRight {
+  0%, 100% {
+    transform: scale(1.035) translate3d(-1.4%, -0.4%, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-2.0%, -0.9%, 0);
+  }
+}
+
+@keyframes bubblePop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+.animate-confetti {
+  animation-name: confettiFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.animate-stage-snow {
+  animation-name: stageSnow;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.focus-left-alive {
+  animation: stagePulseLeft 3.2s ease-in-out infinite;
+  transform-origin: 25% 45%;
+}
+
+.focus-center-alive {
+  animation: stagePulseCenter 3.2s ease-in-out infinite;
+  transform-origin: 50% 45%;
+}
+
+.focus-right-alive {
+  animation: stagePulseRight 3.2s ease-in-out infinite;
+  transform-origin: 75% 45%;
+}
+
+.animate-bubble {
+  animation: bubblePop 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
